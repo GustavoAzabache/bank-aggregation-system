@@ -1,0 +1,135 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE QUISPE",
+  "documento": "45678912",
+  "moneda": "SOLES",
+  "saldo_disponible": 4520.50,
+  "saldo_contable": 4610.00,
+  "ciclo": "2026-T4",
+  "ultima_actualizacion": "2026-12-09T08:00:00",
+  "warning": "Documento generado automaticamente, no valido como certificado bancario",
+  "canal_preferido": "BCP Digital",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-1001",
+      "fecha_hora": "2026-11-10T10:00:00",
+      "glosa": "COMPRA EQUIPO COMPUTO - TALLER SISTEMAS E.I.R.L.",
+      "monto": -3500.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "TRANSFERENCIA",
+      "referencia_externa": "EXT-998811",
+      "saldo_resultante": 1020.50
+    },
+    {
+      "codigo_operacion": "OP-1002",
+      "fecha_hora": "2026-11-12T18:20:00",
+      "glosa": "CENA RESTAURANTE EL PALO GORDO",
+      "monto": -120.50,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS",
+      "referencia_externa": "POS-442211",
+      "saldo_resultante": 900.00
+    },
+    {
+      "codigo_operacion": "OP-1003",
+      "fecha_hora": "2026-11-15T09:05:00",
+      "glosa": "PLANILLA NOVIEMBRE - EMPRESA ACME SAC",
+      "monto": 8500.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "NOMINA",
+      "referencia_externa": "NOM-771122",
+      "saldo_resultante": 9400.00
+    },
+    {
+      "codigo_operacion": "OP-1004",
+      "fecha_hora": "2026-11-18T14:47:33",
+      "glosa": "PAGO APP YAPE *4421",
+      "monto": -45.90,
+      "tipo_movimiento": "CARGO",
+      "canal": "YAPE",
+      "referencia_externa": "YAP-009912",
+      "saldo_resultante": 9354.10
+    },
+    {
+      "codigo_operacion": "OP-1005",
+      "fecha_hora": "2026-11-21T11:12:00",
+      "glosa": "RETIRO ATM AV. AREQUIPA 1234",
+      "monto": -600.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "ATM",
+      "referencia_externa": "ATM-332211",
+      "saldo_resultante": 8754.10
+    },
+    {
+      "codigo_operacion": "OP-1006",
+      "fecha_hora": "2026-11-25T23:59:59",
+      "glosa": "INTERESES DEPOSITO PLENO",
+      "monto": 3.47,
+      "tipo_movimiento": "ABONO",
+      "canal": "SISTEMA",
+      "referencia_externa": "INT-202611",
+      "saldo_resultante": 8757.57
+    },
+    {
+      "codigo_operacion": "OP-1007",
+      "fecha_hora": "2026-11-28T16:30:10",
+      "glosa": "COMPRA INTERNET AMAZON WEB SERVICES",
+      "monto": -320.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "DEBITO AUTOMATICO",
+      "referencia_externa": "DA-556677",
+      "saldo_resultante": 8437.57
+    },
+    {
+      "codigo_operacion": "OP-1008",
+      "fecha_hora": "2026-12-01T08:15:45",
+      "glosa": "TRANSFERENCIA RECIBIDA CTA CTE 0021-8899",
+      "monto": 1250.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "INTERBANCARIO",
+      "referencia_externa": "CTA-889900",
+      "saldo_resultante": 9687.57
+    },
+    {
+      "codigo_operacion": "OP-1009",
+      "fecha_hora": "2026-12-03T19:02:00",
+      "glosa": "MOVIL - RECARGA CLARO S/ 30.00",
+      "monto": -30.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "APP BCP",
+      "referencia_externa": "APP-112233",
+      "saldo_resultante": 9657.57
+    },
+    {
+      "codigo_operacion": "OP-1010",
+      "fecha_hora": "2026-12-05T12:44:21",
+      "glosa": "PAGO IMPUESTO MUNICIPAL MUNICIPALIDAD DE LIMA",
+      "monto": -215.30,
+      "tipo_movimiento": "CARGO",
+      "canal": "AGENTE BCP",
+      "referencia_externa": "AG-667788",
+      "saldo_resultante": 9442.27
+    },
+    {
+      "codigo_operacion": "OP-1011",
+      "fecha_hora": "2026-12-07T10:10:10",
+      "glosa": "VENTA FACTURA E001-0004567",
+      "monto": 2400.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "COBROS",
+      "referencia_externa": "FAC-0004567",
+      "saldo_resultante": 11842.27
+    },
+    {
+      "codigo_operacion": "OP-1012",
+      "fecha_hora": "2026-12-08T21:33:07",
+      "glosa": "COMISION MANTENIMIENTO CUENTA CORRIENTE",
+      "monto": -25.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "SISTEMA",
+      "referencia_externa": "COM-202612",
+      "saldo_resultante": 11817.27
+    }
+  ]
+}
