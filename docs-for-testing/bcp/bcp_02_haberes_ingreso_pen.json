@@ -1,0 +1,35 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE MALCA",
+  "moneda": "SOLES",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 15230.00,
+  "numero_cuenta_nomina": "191-11223344-0-77",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-NOM-101",
+      "fecha_hora": "2026-11-30T08:00:00",
+      "glosa": "HABERES NOVIEMBRE - EMPRESA SAC S.A.C.",
+      "monto": 6800.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "NOMINA"
+    },
+    {
+      "codigo_operacion": "OP-NOM-102",
+      "fecha_hora": "2026-11-30T08:00:01",
+      "glosa": "BONIFICACION DE PRODUCTIVIDAD",
+      "monto": 450.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "NOMINA"
+    },
+    {
+      "codigo_operacion": "OP-NOM-103",
+      "fecha_hora": "2026-10-31T08:00:00",
+      "glosa": "HABERES OCTUBRE - EMPRESA SAC S.A.C.",
+      "monto": 6800.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "NOMINA"
+    }
+  ]
+}

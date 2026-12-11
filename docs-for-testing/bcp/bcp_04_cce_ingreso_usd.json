@@ -1,0 +1,27 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE MALCA",
+  "moneda": "DOLARES",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 1240.55,
+  "cce_codigo": "CCE-PE-8842193",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-CCE-301",
+      "fecha_hora": "2026-11-12T10:45:03",
+      "glosa": "COBRO CCE CLIENTE EXTERIOR - FACTURA 0042",
+      "monto": 850.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "TRANSFERENCIA"
+    },
+    {
+      "codigo_operacion": "OP-CCE-302",
+      "fecha_hora": "2026-12-07T16:20:41",
+      "glosa": "COBRO CCE CONSULTORIA DICIEMBRE",
+      "monto": 320.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "TRANSFERENCIA"
+    }
+  ]
+}

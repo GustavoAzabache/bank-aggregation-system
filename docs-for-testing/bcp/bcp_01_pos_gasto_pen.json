@@ -1,0 +1,43 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE MALCA",
+  "moneda": "SOLES",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 8450.75,
+  "warning": "Movimientos de tarjeta de debito POS",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-POS-001",
+      "fecha_hora": "2026-12-01T19:22:10",
+      "glosa": "POS COMPRA TOTTUS MALL AVENTURA",
+      "monto": -125.90,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS"
+    },
+    {
+      "codigo_operacion": "OP-POS-002",
+      "fecha_hora": "2026-12-03T12:05:44",
+      "glosa": "POS COMPRA REAL PLAZA VEA",
+      "monto": -342.15,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS"
+    },
+    {
+      "codigo_operacion": "OP-POS-003",
+      "fecha_hora": "2026-12-06T20:41:02",
+      "glosa": "POS RESTAURANTE EL SOL",
+      "monto": -89.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS"
+    },
+    {
+      "codigo_operacion": "OP-POS-004",
+      "fecha_hora": "2026-12-09T18:15:37",
+      "glosa": "POS FARMACIA INKA FARMA",
+      "monto": -67.40,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS"
+    }
+  ]
+}

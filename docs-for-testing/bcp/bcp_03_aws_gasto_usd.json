@@ -1,0 +1,35 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE MALCA",
+  "moneda": "DOLARES",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 1240.55,
+  "warning": "Cargos por servicios cloud en dolares",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-AWS-201",
+      "fecha_hora": "2026-11-05T03:12:55",
+      "glosa": "AMAZON WEB SERVICES LATAM",
+      "monto": -42.30,
+      "tipo_movimiento": "CARGO",
+      "canal": "INTERNET"
+    },
+    {
+      "codigo_operacion": "OP-AWS-202",
+      "fecha_hora": "2026-12-05T03:14:08",
+      "glosa": "AMAZON WEB SERVICES LATAM",
+      "monto": -47.85,
+      "tipo_movimiento": "CARGO",
+      "canal": "INTERNET"
+    },
+    {
+      "codigo_operacion": "OP-AWS-203",
+      "fecha_hora": "2026-12-08T22:30:19",
+      "glosa": "GITHUB TEAM SUSCRIPCION MENSUAL",
+      "monto": -4.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "INTERNET"
+    }
+  ]
+}
