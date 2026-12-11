@@ -1,135 +1,112 @@
 {
   "entidad": "BCP",
   "numero_cuenta": "191-98765432-0-11",
-  "titular": "GUSTAVO AZABACHE QUISPE",
+  "titular": "GUSTAVO AZABACHE MALCA",
   "documento": "45678912",
   "moneda": "SOLES",
-  "saldo_disponible": 4520.50,
-  "saldo_contable": 4610.00,
-  "ciclo": "2026-T4",
-  "ultima_actualizacion": "2026-12-09T08:00:00",
-  "warning": "Documento generado automaticamente, no valido como certificado bancario",
-  "canal_preferido": "BCP Digital",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 12450.75,
+  "saldo_contable": 12890.10,
+  "limite_credito": 0.00,
+  "ultima_actualizacion": "2026-12-09T23:59:59",
+  "warning": "Los montos en negativo representan cargos",
+  "canal_preferido": "APP",
   "movimientos": [
     {
-      "codigo_operacion": "OP-1001",
-      "fecha_hora": "2026-11-10T10:00:00",
-      "glosa": "COMPRA EQUIPO COMPUTO - TALLER SISTEMAS E.I.R.L.",
-      "monto": -3500.00,
-      "tipo_movimiento": "CARGO",
-      "canal": "TRANSFERENCIA",
-      "referencia_externa": "EXT-998811",
-      "saldo_resultante": 1020.50
-    },
-    {
-      "codigo_operacion": "OP-1002",
-      "fecha_hora": "2026-11-12T18:20:00",
-      "glosa": "CENA RESTAURANTE EL PALO GORDO",
-      "monto": -120.50,
-      "tipo_movimiento": "CARGO",
-      "canal": "POS",
-      "referencia_externa": "POS-442211",
-      "saldo_resultante": 900.00
-    },
-    {
-      "codigo_operacion": "OP-1003",
-      "fecha_hora": "2026-11-15T09:05:00",
-      "glosa": "PLANILLA NOVIEMBRE - EMPRESA ACME SAC",
-      "monto": 8500.00,
+      "codigo_operacion": "OP-900111",
+      "fecha_hora": "2026-10-02T09:15:00",
+      "glosa": "ABONO TRANSFERENCIA INTERBANK CTA 891",
+      "monto": 3500.00,
       "tipo_movimiento": "ABONO",
-      "canal": "NOMINA",
-      "referencia_externa": "NOM-771122",
-      "saldo_resultante": 9400.00
+      "canal": "TRANSFERENCIA"
     },
     {
-      "codigo_operacion": "OP-1004",
-      "fecha_hora": "2026-11-18T14:47:33",
-      "glosa": "PAGO APP YAPE *4421",
-      "monto": -45.90,
+      "codigo_operacion": "OP-900112",
+      "fecha_hora": "2026-10-03T20:41:12",
+      "glosa": "COMPRAS ONLINE AMAZON WEB SERVICES",
+      "monto": -289.90,
       "tipo_movimiento": "CARGO",
-      "canal": "YAPE",
-      "referencia_externa": "YAP-009912",
-      "saldo_resultante": 9354.10
+      "canal": "INTERNET"
     },
     {
-      "codigo_operacion": "OP-1005",
-      "fecha_hora": "2026-11-21T11:12:00",
-      "glosa": "RETIRO ATM AV. AREQUIPA 1234",
+      "codigo_operacion": "OP-900113",
+      "fecha_hora": "2026-10-11T13:02:44",
+      "glosa": "PAGO TARJETA CREDITO BCP",
+      "monto": -1500.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "APP"
+    },
+    {
+      "codigo_operacion": "OP-900114",
+      "fecha_hora": "2026-10-19T08:30:05",
+      "glosa": "NÓMINA OCTUBRE - EMPRESA SAC S.A.C.",
+      "monto": 6800.00,
+      "tipo_movimiento": "ABONO",
+      "canal": "NOMINA"
+    },
+    {
+      "codigo_operacion": "OP-900115",
+      "fecha_hora": "2026-10-25T19:12:59",
+      "glosa": "RESTAURANTE LA BIRRERIA - POS 04",
+      "monto": -185.50,
+      "tipo_movimiento": "CARGO",
+      "canal": "POS"
+    },
+    {
+      "codigo_operacion": "OP-900116",
+      "fecha_hora": "2026-11-01T11:44:31",
+      "glosa": "CARGO MINUTOS INTERNET CLARO 300MB",
+      "monto": -99.90,
+      "tipo_movimiento": "CARGO",
+      "canal": "DEBITO_AUTOMATICO"
+    },
+    {
+      "codigo_operacion": "OP-900117",
+      "fecha_hora": "2026-11-05T16:20:00",
+      "glosa": "RETIRO CAJERO BCP MIRAFLORES 02",
       "monto": -600.00,
       "tipo_movimiento": "CARGO",
-      "canal": "ATM",
-      "referencia_externa": "ATM-332211",
-      "saldo_resultante": 8754.10
+      "canal": "CAJERO"
     },
     {
-      "codigo_operacion": "OP-1006",
-      "fecha_hora": "2026-11-25T23:59:59",
-      "glosa": "INTERESES DEPOSITO PLENO",
-      "monto": 3.47,
+      "codigo_operacion": "OP-900118",
+      "fecha_hora": "2026-11-14T10:05:17",
+      "glosa": "ABONO REEMBOLSO SEGURO SALUD",
+      "monto": 450.25,
       "tipo_movimiento": "ABONO",
-      "canal": "SISTEMA",
-      "referencia_externa": "INT-202611",
-      "saldo_resultante": 8757.57
+      "canal": "TRANSFERENCIA"
     },
     {
-      "codigo_operacion": "OP-1007",
-      "fecha_hora": "2026-11-28T16:30:10",
-      "glosa": "COMPRA INTERNET AMAZON WEB SERVICES",
-      "monto": -320.00,
+      "codigo_operacion": "OP-900119",
+      "fecha_hora": "2026-11-21T21:58:03",
+      "glosa": "COMPRA SUPERMERCADO REAL PLAZA VEA",
+      "monto": -412.35,
       "tipo_movimiento": "CARGO",
-      "canal": "DEBITO AUTOMATICO",
-      "referencia_externa": "DA-556677",
-      "saldo_resultante": 8437.57
+      "canal": "POS"
     },
     {
-      "codigo_operacion": "OP-1008",
-      "fecha_hora": "2026-12-01T08:15:45",
-      "glosa": "TRANSFERENCIA RECIBIDA CTA CTE 0021-8899",
-      "monto": 1250.00,
+      "codigo_operacion": "OP-900120",
+      "fecha_hora": "2026-11-30T23:59:59",
+      "glosa": "INTERESES DEPOSITO PREFERENTE",
+      "monto": 18.63,
       "tipo_movimiento": "ABONO",
-      "canal": "INTERBANCARIO",
-      "referencia_externa": "CTA-889900",
-      "saldo_resultante": 9687.57
+      "canal": "SISTEMA"
     },
     {
-      "codigo_operacion": "OP-1009",
-      "fecha_hora": "2026-12-03T19:02:00",
-      "glosa": "MOVIL - RECARGA CLARO S/ 30.00",
-      "monto": -30.00,
+      "codigo_operacion": "OP-900121",
+      "fecha_hora": "2026-12-04T07:45:22",
+      "glosa": "PEAJE AUTOPISTA CONDORITO APP",
+      "monto": -14.00,
       "tipo_movimiento": "CARGO",
-      "canal": "APP BCP",
-      "referencia_externa": "APP-112233",
-      "saldo_resultante": 9657.57
+      "canal": "APP"
     },
     {
-      "codigo_operacion": "OP-1010",
-      "fecha_hora": "2026-12-05T12:44:21",
-      "glosa": "PAGO IMPUESTO MUNICIPAL MUNICIPALIDAD DE LIMA",
-      "monto": -215.30,
+      "codigo_operacion": "OP-900122",
+      "fecha_hora": "2026-12-08T18:33:41",
+      "glosa": "CENA FAMILIA - RESTAURANT EL SOL",
+      "monto": -267.80,
       "tipo_movimiento": "CARGO",
-      "canal": "AGENTE BCP",
-      "referencia_externa": "AG-667788",
-      "saldo_resultante": 9442.27
-    },
-    {
-      "codigo_operacion": "OP-1011",
-      "fecha_hora": "2026-12-07T10:10:10",
-      "glosa": "VENTA FACTURA E001-0004567",
-      "monto": 2400.00,
-      "tipo_movimiento": "ABONO",
-      "canal": "COBROS",
-      "referencia_externa": "FAC-0004567",
-      "saldo_resultante": 11842.27
-    },
-    {
-      "codigo_operacion": "OP-1012",
-      "fecha_hora": "2026-12-08T21:33:07",
-      "glosa": "COMISION MANTENIMIENTO CUENTA CORRIENTE",
-      "monto": -25.00,
-      "tipo_movimiento": "CARGO",
-      "canal": "SISTEMA",
-      "referencia_externa": "COM-202612",
-      "saldo_resultante": 11817.27
+      "canal": "POS"
     }
   ]
 }

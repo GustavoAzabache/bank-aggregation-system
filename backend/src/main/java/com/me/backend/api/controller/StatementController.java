@@ -1,5 +1,6 @@
 package com.me.backend.api.controller;
 
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
@@ -17,6 +18,8 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.me.backend.api.dto.IngestionAcceptedResponse;
 import com.me.backend.ingestion.ReactiveIngestionWorker;
+import com.me.backend.persistence.entity.TransactionEntity;
+import com.me.backend.persistence.repository.TransactionRepository;
 
 import lombok.RequiredArgsConstructor;
 import reactor.core.publisher.Flux;
@@ -28,6 +31,14 @@ import reactor.core.publisher.Mono;
 public class StatementController {
 
     private final ReactiveIngestionWorker ingestionWorker;
+    private final TransactionRepository repository;
+
+    @GetMapping
+    public Mono<ResponseEntity<List<TransactionEntity>>> listTransactions() {
+        return repository.findAllByOrderByTransactionDateDesc()
+                .collectList()
+                .map(ResponseEntity::ok);
+    }
 
     @PostMapping(value = "/upload", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public Mono<ResponseEntity<IngestionAcceptedResponse>> uploadStatements(
@@ -62,9 +73,11 @@ public class StatementController {
 
     @GetMapping("/status/{batchId}")
     public Mono<ResponseEntity<Map<String, String>>> getBatchStatus(@PathVariable UUID batchId) {
-        return Mono.just(ResponseEntity.ok(Map.of(
+        return Mono.just(
+            ResponseEntity.ok(Map.of(
                 "batchId", batchId.toString(),
                 "status", ingestionWorker.getStatus(batchId)
-        )));
+            ))
+        );
     }
 }

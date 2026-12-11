@@ -12,4 +12,6 @@ import reactor.core.publisher.Flux;
 
 public interface TransactionRepository extends ReactiveCrudRepository<TransactionEntity, UUID> {
     Flux<TransactionEntity> findByAmountGreaterThanAndCurrency(BigDecimal amount, Currency currency);
+
+    Flux<TransactionEntity> findAllByOrderByTransactionDateDesc();
 }
