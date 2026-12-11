@@ -1,0 +1,35 @@
+{
+  "entidad": "BCP",
+  "numero_cuenta": "191-98765432-0-11",
+  "titular": "GUSTAVO AZABACHE MALCA",
+  "moneda": "SOLES",
+  "ciclo": "2026-Q4",
+  "saldo_disponible": 8450.75,
+  "warning": "Retiros en cajero automatico",
+  "movimientos": [
+    {
+      "codigo_operacion": "OP-ATJ-401",
+      "fecha_hora": "2026-11-18T09:33:12",
+      "glosa": "RETIRO CAJERO BCP MIRAFLORES 02",
+      "monto": -400.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "CAJERO"
+    },
+    {
+      "codigo_operacion": "OP-ATJ-402",
+      "fecha_hora": "2026-11-25T21:07:56",
+      "glosa": "RETIRO CAJERO BCP SAN ISIDRO 05",
+      "monto": -200.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "CAJERO"
+    },
+    {
+      "codigo_operacion": "OP-ATJ-403",
+      "fecha_hora": "2026-12-10T13:52:44",
+      "glosa": "RETIRO CAJERO BCP MIRAFLORES 02",
+      "monto": -150.00,
+      "tipo_movimiento": "CARGO",
+      "canal": "CAJERO"
+    }
+  ]
+}
